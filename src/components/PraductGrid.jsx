@@ -2,7 +2,7 @@ import React from 'react'
 import PraductCard from './PraductCard'
 import {products} from '../data/praducts'
 const PraductGrid = () => {
-  console.log(products)
+
   return (
     <div className='p-12'>
       <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
